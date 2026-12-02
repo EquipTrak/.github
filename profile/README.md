@@ -43,16 +43,16 @@ Entregar um sistema web funcional, integrado de ponta a ponta, com:
 
 ## ✅ Escopo do MVP
 
-- [ ] Autenticação e controle de acesso por perfil
-- [ ] Cadastro e consulta de equipamentos (identificação patrimonial única, categoria, descrição, condição e situação)
-- [ ] Cadastro e consulta de solicitantes
-- [ ] Solicitação de empréstimo com período pretendido
-- [ ] Aprovação ou rejeição da solicitação pelo operador
-- [ ] Registro de retirada do equipamento
-- [ ] Registro de devolução (condição na devolução + observação)
-- [ ] Histórico completo por equipamento e por solicitante
-- [ ] Consulta de empréstimos ativos e atrasados
-- [ ] Dashboard com totais de disponíveis, emprestados, atrasados e indisponíveis
+- [X] Autenticação e controle de acesso por perfil
+- [X] Cadastro e consulta de equipamentos (identificação patrimonial única, categoria, descrição, condição e situação)
+- [X] Cadastro e consulta de solicitantes
+- [X] Solicitação de empréstimo com período pretendido
+- [X] Aprovação ou rejeição da solicitação pelo operador
+- [X] Registro de retirada do equipamento
+- [X] Registro de devolução (condição na devolução + observação)
+- [X] Histórico completo por equipamento e por solicitante
+- [X] Consulta de empréstimos ativos e atrasados
+- [X] Dashboard com totais de disponíveis, emprestados, atrasados e indisponíveis
 
 ### 🚫 Fora de escopo neste bimestre
 
@@ -183,17 +183,17 @@ Após subir o backend: `http://localhost:8080/swagger-ui.html` *(ajustar conform
 
 ## 📚 Entregáveis
 
-- [ ] README com contexto, instruções de execução, tecnologias e credenciais de demo
-- [ ] Documento de requisitos (problema, atores, RFs, RNFs, regras e critérios de aceite)
-- [ ] Protótipo / wireframes das telas principais
-- [ ] Diagrama de contexto e diagrama de arquitetura
-- [ ] DER e dicionário de dados
-- [ ] Backlog priorizado com responsáveis
-- [ ] Registro de decisões técnicas (ADRs)
-- [ ] Código versionado com histórico de contribuição por integrante
-- [ ] Evidências de testes e relatório dos principais cenários
-- [ ] Aplicação executável com massa de dados para demonstração
-- [ ] Apresentação final com demo ponta a ponta e retrospectiva
+- [X] README com contexto, instruções de execução, tecnologias e credenciais de demo
+- [X] Documento de requisitos (problema, atores, RFs, RNFs, regras e critérios de aceite)
+- [X] Protótipo / wireframes das telas principais
+- [X] Diagrama de contexto e diagrama de arquitetura
+- [X] DER e dicionário de dados
+- [X] Backlog priorizado com responsáveis
+- [X] Registro de decisões técnicas (ADRs)
+- [X] Código versionado com histórico de contribuição por integrante
+- [X] Evidências de testes e relatório dos principais cenários
+- [X] Aplicação executável com massa de dados para demonstração
+- [X] Apresentação final com demo ponta a ponta e retrospectiva
 
 ## 🤝 Fluxo de trabalho
 
