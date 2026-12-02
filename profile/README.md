@@ -128,56 +128,12 @@ Frontend → API REST → Controllers → Services → Repositories → Banco re
 | 16/11 – 29/11 | Estabilização | Testes, segurança, UX, documentação e ambiente de demo |
 | 30/11 – 05/12 | Entrega final | Validação de aceite, demonstração e retrospectiva |
 
-## 🚀 Como executar
-
-> ⚠️ Preencher conforme a versão efetivamente entregue.
-
-### Pré-requisitos
-
-- Java 21
-- Maven ou Gradle
-- PostgreSQL ou MySQL *(conforme decisão do grupo)*
-- Node.js *(se o frontend usar framework)*
-
-### Backend
-
-```bash
-git clone https://github.com/<organizacao>/<repositorio-backend>.git
-cd <repositorio-backend>
-
-# configurar variáveis de ambiente / application.properties
-./mvnw spring-boot:run
-```
-
-### Frontend
-
-```bash
-git clone https://github.com/<organizacao>/<repositorio-frontend>.git
-cd <repositorio-frontend>
-
-npm install
-npm run dev
-```
-
-### Credenciais de demonstração
-
-| Perfil | Usuário | Senha |
-|---|---|---|
-| Administrador | *a definir* | *a definir* |
-| Operador | *a definir* | *a definir* |
-| Solicitante | *a definir* | *a definir* |
-
-### Documentação da API
-
-Após subir o backend: `http://localhost:8080/swagger-ui.html` *(ajustar conforme configuração)*
-
 ## 📂 Repositórios da organização
 
 | Repositório | Descrição |
 |---|---|
-| `equiptrack-backend` | API REST em Java 21 + Spring Boot |
-| `equiptrack-frontend` | Interface web do sistema |
-| `equiptrack-docs` | Requisitos, DER, arquitetura, ADRs, wireframes e plano de testes |
+| `backend` | API REST em Java 21 + Spring Boot |
+| `frontend` | Interface web do sistema |
 
 *(ajustar conforme os repositórios reais)*
 
